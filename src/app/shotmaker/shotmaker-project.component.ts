@@ -122,7 +122,9 @@ export class ShotmakerProjectComponent implements OnInit {
         blocking: true,
       },
       shadows: undefined,
-      video: undefined,
+      video: {
+        link: "assets/shotmaker/movies-like-this-v1.mov",
+      },
       locations: {
         enabled: false,
         googleDriveFolderId: "disabled",
